@@ -38,25 +38,23 @@ Hi! I'm Riley Moses T. Veloso. I am an aspiring coder/artist who likes coding an
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was merely just lines of code in HTML using notepad
+Now, programming for me is a way of making things that can make peoples lives easier by doing the long stuff for them.
 
 ### The program I'm proudest of
-...
+I am proudest of the Samal Trip Budget program because it was fun making the inputs and all.
 
 ### The program that almost made me give up
-...
+Org Shirt order almost made me give up because at the time i was still getting the hang of linking inputs to conditons and prints.
 
 ---
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [Samal Day Trip Budget (Hard)](Samal_Day_Trip_Budget_(Hard))
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
