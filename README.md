@@ -69,12 +69,12 @@ Org Shirt order almost made me give up because at the time i was still getting t
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to make separate attributes and group them for variables into instead of making separate variables and how to create individual objects from those classes to model real-world things in code.
 - **What was hard, and what helped:** Getting the right constructors for School Coop Item was tricky but practice helped me 
-- **Best Program:** [link to the file](<04-Classes-and-Objects/School Coop Item>)
+- **Best Program:** [School Coop Item](<04-Classes-and-Objects/School Coop Item>)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how to make sub/child classes to extend the attributes of classes and objects
 - **What was hard, and what helped:** in School Coop Item(Inheritance), it was pretty hard to connect the subclasses to the main parent class, and reviewing my main class helped me finish it.
-- **Best Program:** [link to the file](<05-Inheritance/School Coop Item (Inheritance)>)
+- **Best Program:** [School Coop Item (Inheritance)](<05-Inheritance/School Coop Item (Inheritance)>)
 
 ---
 
