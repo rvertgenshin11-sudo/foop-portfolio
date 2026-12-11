@@ -10,7 +10,7 @@ G12 learner who likes coding with Java.
 
 ## About Me
 
-Hi! I'm Riley Moses T. Veloso. I am an aspiring coder/artist who likes coding and drawing. I plan to 
+Hi! I'm Riley Moses T. Veloso. I am an aspiring coder/artist who likes coding and drawing. I plan to pursue BS-IT and BMMA for college.
 
 ---
 
@@ -59,28 +59,28 @@ Org Shirt order almost made me give up because at the time i was still getting t
 ### Topic 2: Control Structures
 - I learned how to make if-else condition statements, how to repeat them and I also learned how to make different loop conditions for a certain situation. 
 - **What was hard, and what helped:** E-Wallet program was kind of tricky to pull off, but again, reviewing previous activities helped me figure out the looping.
-- **Best Program:** [link to the file](<02-Control-Structures/PE Workout Counter>)
+- **Best Program:** [PE Workout Counter](<02-Control-Structures/PE Workout Counter>)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to make big code into smaller, reusable code and loop through multiple values at once using arrays instead of making separate variables for everything.
 - **What was hard, and what helped:** Grade Classification was a bit tricky, though I was able to get the hang of it after practicing arrays for a bit.
-- **Best Program:** [link to the file](<03-Methods-and-Arrays/Grade Classification>)
+- **Best Program:** [Grade Classification](<03-Methods-and-Arrays/Grade Classification>)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how to make separate attributes and group them for variables into instead of making separate variables and how to create individual objects from those classes to model real-world things in code.
-- **What was hard, and what helped:** Getting the right constructors for Coop Item 
-- **Best Program:** [link to the file](04-Classes-and-Objects)
+- **What was hard, and what helped:** Getting the right constructors for School Coop Item was tricky but practice helped me 
+- **Best Program:** [link to the file](<04-Classes-and-Objects/School Coop Item>)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **Best Program:** [link to the file](05-Inheritance)
+- **What I learned:** I learned how to make sub/child classes to extend the attributes of classes and objects
+- **What was hard, and what helped:** in School Coop Item(Inheritance), it was pretty hard to connect the subclasses to the main parent class, and reviewing my main class helped me finish it.
+- **Best Program:** [link to the file](<05-Inheritance/School Coop Item (Inheritance)>)
 
 ---
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
+Since I liked drawing a lot, I was very much thinking about pursuing BMMA instead, though I am also content with doing IT if it doesn't work out.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
 If you are considering Pre-CS as of the moment, make sure you really put your heart into it and really make sure you do your best when the time comes.
