@@ -54,7 +54,7 @@ Org Shirt order almost made me give up because at the time i was still getting t
 ### Topic 1: Java Basics
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [Samal Day Trip Budget (Hard)](Samal_Day_Trip_Budget_(Hard))
+- **My best program here:** [Samal Day Trip Budget (Hard)](<01-Java-Basics/Samal Day Trip Budget (Hard)>)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
