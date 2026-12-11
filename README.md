@@ -52,39 +52,35 @@ Org Shirt order almost made me give up because at the time i was still getting t
 ## What I Learned in Each Topic
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [Samal Day Trip Budget (Hard)](<01-Java-Basics/Samal Day Trip Budget (Hard)>)
+- **What I learned:** I learned how to use Java and how to make inputs.
+- Org Shirt Order(Med) for me was pretty hard and looking back and reviewing my previous activities helped me solve it.
+- **Best Program:** [Samal Day Trip Budget (Hard)](<01-Java-Basics/Samal Day Trip Budget (Hard)>)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
+- I learned how to make if-else condition statements, how to nest them and I also learned how to make 
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **Best Program:** [link to the file](<02-Control-Structures/>)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **Best Program:** [link to the file](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **Best Program:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
 - **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **Best Program:** [link to the file](05-Inheritance)
 
 ---
-
-## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
 ...
 
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
-
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+If you are considering Pre-CS as of the moment, make sure you really put your heart into it and really make sure you do your best when the time comes.
